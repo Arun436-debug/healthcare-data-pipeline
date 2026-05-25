@@ -36,7 +36,7 @@ REDSHIFT_CONN_ID = 'redshift_default'
 default_args = {
     "owner"      : "airflow",
     "start_date" : pendulum.datetime(2024, 1, 1, tz="UTC"),
-    "retries"    : 2,
+    "retries"    : 3,
     "retry_delay": timedelta(seconds=20)
 }
 
